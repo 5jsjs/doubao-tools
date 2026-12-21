@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head><title>物体中心指向球心可视化方法 - 豆包</title></head>
+<body>
+<div class="share-header">
+  <h1 class="thread-title">物体中心指向球心可视化方法</h1>
+  <span>2026 年 12 月 21 日</span>
+  <span>AI 生成可能有误 注意核实</span>
+</div>
+<div class="message-list">
+  <div class="message-item user">
+    <div class="message-content"><p>想象一个几何图形所有物体内部中心点指向一个球的圆心，怎么进行可视化出来</p></div>
+  </div>
+  <div class="message-item assistant">
+    <div class="message-content">
+      <p>核心思路：每个物体算出自身中心点，从每个中心点画一条线段指向公共球心。</p>
+      <h2>数学基础</h2>
+      <p>球心 \( \boldsymbol{C}=(c_x,c_y,c_z) \)，第 i 个物体中心 \( \boldsymbol{P}_i \)。</p>
+      <h2>方案 1：Matplotlib 3D</h2>
+      <pre><code>import numpy as np
+import matplotlib.pyplot as plt
+
+for p in points:
+    ax.plot([p[0], 0], [p[1], 0], [p[2], 0])
+</code></pre>
+      <ul><li>颜色映射：按距离着色</li><li>箭头：靠近球心位置加箭头</li></ul>
+      <button>复制</button>
+    </div>
+  </div>
+</div>
+<div class="footer">和豆包继续聊</div>
+</body>
+</html>
